@@ -1,0 +1,9 @@
+client_secrets.json
+token.json
+*.wav
+output/
+!output/.gitkeep
+__pycache__/
+*.pyc
+.venv/
+venv/

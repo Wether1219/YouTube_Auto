@@ -1,0 +1,40 @@
+# auto_youtube 設定ファイル
+# STATE.md が「未測定」の項目に対応する値は、ここでも空のままにしておくこと。
+# AIが勝手に埋めてはならない（推測禁止ルール）。
+
+voicevox:
+  host: "127.0.0.1"
+  port: 50021
+  speaker_id: 14  # 冥鳴ひまり（ノーマル）。STATE.md 参照
+  credit_text: "VOICEVOX：冥鳴ひまり／立ち絵：とらっかぁ様"  # 動画説明文の先頭に必ず挿入する
+
+font:
+  path: "C:\\Windows\\Fonts\\BIZ-UDGothicB.ttc"
+
+video:
+  width: 1920
+  height: 1080
+  fps: 30
+  margin_sec: 0.3  # 各シーンの末尾に足す余白（秒）
+
+background:
+  type: "color"  # "color" または "image"
+  color: [0, 0, 0]
+  image_path: ""  # type: "image" のときに使う（動画背景は未対応）
+
+subtitle:
+  font_size: 60
+  color: "white"
+  position_from_bottom: 80  # 画面下端からの距離（px）
+
+youtube:
+  client_secrets_path: "client_secrets.json"
+  token_path: "token.json"
+  category_id: "22"
+  default_privacy_status: "private"  # public は CLI の明示フラグでのみ許可
+  made_for_kids: false
+  contains_synthetic_media: true
+  daily_upload_limit_units: 10000
+  upload_cost_units: 1600
+
+output_dir: "output"
